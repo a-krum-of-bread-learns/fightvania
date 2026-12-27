@@ -32,18 +32,20 @@ interview who just ask them if they say no thats ok i could just use some vids t
 
 
 
-### what are posiel insights that i curently may see
+
+
+## what are possible insights that i currently may see
 - fighting game input is not built to be intuitive for new players but for pr-existing players
 - fighting games throw players into the deep end first
 - fighting game tutorials and single player modes are bad and bad
-- sf6 gave every character a target combo probably
+- sf6 gave every character a target combo probably (false)
 - motion inputs aren't visually intuitive (exept that one guy with half circles in gg)
 - cool stuff can be very easy
 - more single player content is needed
 - fighting game difficulty isn't in the buttons or controls (2xko had "simple inputs" but extreamly high execution)
-- 
+- fighting games input maps is not inline with the the games industry 
 
-# play testing
+## play testing
 https://www.youtube.com/watch?v=_AvKJqzuLiY
 - i should do some kind of playtest like this dev
 - they found that the controller was the thing that needed to fix 
@@ -52,7 +54,30 @@ https://www.youtube.com/watch?v=_AvKJqzuLiY
 - i don't actual have a good keyboard experience for speed testing
 - a public play test would get a lot more info 
 
-youtube links to look at
+## the product design article
+- fighing games have a product design problem
+	https://youtu.be/B_DBsvsg6Jo?si=COLrjUo9RifXE_z3
+	an article summary with link to the articale that may be broken below but seems fine on computer
+	https://cthor.me/Fighting-games-product-design
+	anotehr vid on the article
+	https://youtu.be/qqR63MQV8ZQ?si=052DmD-YO0pire3R
+	sayjam on the article
+	https://youtu.be/CGAAacAbzkk?si=oTztZg63y_4NbszO
+	maximulium talks in response to the articale 
+	https://youtu.be/gVvEdfNu4ok?si=9YeoAA6vdyS0jVXh
+	some guy on the articale who is not fully on figting games shows a bit of the steam stuff
+	https://youtu.be/2Bi8-_DM2gg?si=LL4LPWZoWZcFdV-N
+	this person didnt add much for me 
+	https://youtu.be/fDhFmhUYe7k?si=el5pfR4j1M7vkB-G
+	2 people back and forth on the article gave that the training tools need more presets. it also needs to have more presets from the devs like block mix up practice. frame trap situations 
+	see [[Events or alternate game modes and system ideas]] 
+	function of a character is not likely to be important to new players its who looks cool
+	movement options for more experienced players may care a bit more
+- do fighting games have a design problem
+	https://youtu.be/sD4-lmL4Svk?si=Nj04YkJatTka74Jk
+	brian_f and idom on the article the stuff around the game play matters for new players more like other game modes fighting games are adventure. there is already lots of fps games and people have the experience built up so they need more story modes. good fun and stuff. example minimum 7 hit combo to break the armor. this is a genre problem. we need to teach the game (unwilling to learn vs its not fun to learn). current games don't translate the mechanics into the game play and they need synergy.
+	
+## youtube links to look at
 - the problem with teaching fighting games
 	https://www.youtube.com/watch?v=KbfccSwm_ZM
 	
@@ -75,27 +100,6 @@ youtube links to look at
 - why fighting games stuggle to be popular 
 	https://youtu.be/NVv8mUzC8ag?si=wU8Ot2OuB0a9Gy7s
 	kinda a video sumary of what i am trying to aim for for the bussness side by have high quality products
-- fighing games have a product design problem
-	https://youtu.be/B_DBsvsg6Jo?si=COLrjUo9RifXE_z3
-	an article summary  with link to the articale that may be broken below but seems fine on computer
-	https://cthor.me/Fighting-games-product-design
-	anotehr vid on the article
-	https://youtu.be/qqR63MQV8ZQ?si=052DmD-YO0pire3R
-	sayjam on the article
-	https://youtu.be/CGAAacAbzkk?si=oTztZg63y_4NbszO
-	maximulium talks in response to the articale 
-	https://youtu.be/gVvEdfNu4ok?si=9YeoAA6vdyS0jVXh
-	some guy on the articale who is not fully on figting games shows a bit of the steam stuff
-	https://youtu.be/2Bi8-_DM2gg?si=LL4LPWZoWZcFdV-N
-	this person didnt add much for me 
-	https://youtu.be/fDhFmhUYe7k?si=el5pfR4j1M7vkB-G
-	2 people back and forth on the article gave that the training tools need more presets. it also needs to have more presets from the devs like block mix up practice. frame trap situations 
-	see [[Events or alternate game modes and system ideas]] 
-	function of a character is not likely to be important to new players its who looks cool
-	movement options for more experienced players may care a bit more
-	https://youtu.be/sD4-lmL4Svk?si=Nj04YkJatTka74Jk
-	brian_f and idom on the article the stuff around the game play matters for new players more like other game modes fighting games are adventure. there is already lots of fps games and people have the experience built up so they need more story modes. good fun and stuff. example minimum 7 hit combo to break the armor. this is a genre problem. we need to teach the game (unwilling to learn vs its not fun to learn). current games don't translate the mechanics into the game play and they need synergy.
-	
 	
 - why dead lock is actualy EASIER than fighting games
 	https://youtu.be/m88gB-lHn2k?si=7e9KWtzXaF6HPG3O
@@ -307,14 +311,46 @@ why i like avatar legends (broski)
 its time to review... tokon 
 	https://www.youtube.com/watch?v=d3ZDFvuk8XI
 	they have both well expianied combo tirals and puzzle mode combos that dont have play back
-<<<<<<< HEAD
+why fighting games still use motion inputs tryntrox
+	https://youtu.be/enzwfHlkqek?si=qVr3IMioyWSvfJA_
+	explain to a new person forward, down down, forward makes you go up. new player knew what they wanted to do  but the motion inputs made it not possible for them to do it. since street fighter 2 they have been trying to make the motions easier to preform eventually sf6 made modern controls. the motion changes the move the charge for guile is important. dp if much faster matters tho and in smash the motion gives bonuses. being good at the game isn't dependent on motion inputs. 1 button supers are scary so the question is what happens when you give different access speeds to the same move. the input has value like music.  
+every smash clone has a unsolvable problem 
+	https://youtu.be/BqhBHhxUOR8?si=wu_ZzAlO8ATyxeDh
+	going down to competitive mainly only hurts the players and kills a game quick. extremely shallow games die quick. Nintendo has 25 years of experience making super smash bros and is the most experienced in it. in traditional fgc its the people with the most experience that are succeeding. additionally super smash bros is the accumulation of video game history its self. **so instead be uniquely your own game instead** 
+thyphoon teaches his girl fend in ranked
+	https://youtu.be/dm-AXZUgBsw?si=t--6dOCOPla6HUZg
+	num pad notation is not written in a way that is bi-directional as it is only one direction left to right is there a way to do it better?
+the price(s) of competitive games
+	https://youtu.be/BxOdwDCh58Y?si=48eLNJCYymMtA4RH
+	game with all charterers cost more than a full game price. They are priced like mmo expansion. fighting games are in a weird pricing structure. probably the worst possible pricing structure 
+4 percent of games make 70% of money
+	https://youtu.be/yqIBHPXUnYo?si=XDGWJB7rPRyGI5C8
+	the games that are of this 4 percent are also listed on console and PC video references an article too
+the game that cured my button mashing 
+	https://youtu.be/sIB08OM4owM?si=JzjSOz_C_DqO5pEz
+	game called Mega Knockdown 
+	a training mode that is like Pokemon where you and the opponent pick an option at the same time.  The game may operate a lot like yomi hustle but looks a lot more classical and it is unclear if it has motion inputs. 
+	you don't need to have a crouch option in a game so I could cut that out of mine and save a bit of work and animation effort?
+sf6 is basically Mario party 
+	https://youtu.be/BT-5ozyf4Dc?si=tgdwu2AFYkFOcdiP
+	people have trouble moving forward and getting closer to the opponent witch drive rush helps a good amount. why not try walk and block tho?
+the history of every video game genre
+	https://youtu.be/Dbgdi7BzMR0?si=SDbqIKuInFFi8yT3
+	12% of his data set is platforms time stamp 32:55
+	act 4 called the ultimate genre has action adventure witch also grows out of the graph like platforms "by 2002 20%of all games in [his] data set are action adventure games" one of the most popular genre witch also includes most other genre in it as well.  with out combat enemies were seen as more frightening so to make something a bit more scary disable combat entirely. indies strip games to their foundations and build up from there.
+steet fighter 6 ruined overheads
+	https://youtu.be/sjDZ0H7NZgQ?si=nJkL3FXfs7pKlZgq
+	over heads exploits people who hold down block and are designed to be reachable some of the time.  higher reward higher risk most of the time (but in 6 it feels that the game has more reward for countering it in the best way as in jump on comand grab). in sf6 overheads were round closer and are safe on block and are way stronger than compared to 5. shoul overheads be safe or not is subjective. perfect parry to punish everything to get a combo. combos are easy but defense is hard in this game. perfect parry isn't optional. very interesting. people seem to prefer offence rather than defense is a thing i should know more about  i have a hunch that its offence that is preferred
 ## riot game shuts down 2xko
-Maximilian: [https://youtu.be/-DOwUIHZplk?si=bMbblq1buoM2ZjrS](https://youtu.be/-DOwUIHZplk?si=bMbblq1buoM2ZjrS)
+  
+Riot quits 2XKO Maximilian: [https://youtu.be/-DOwUIHZplk?si=bMbblq1buoM2ZjrS](https://youtu.be/-DOwUIHZplk?si=bMbblq1buoM2ZjrS)
 - Riot seemed like it wanted to kill the game but was obligated to release it.
 - They have netcode that runs through a server rather than peer-to-peer.
 - The input system seemed like it wasn't good for members of the FGC.
 - It did have complexity.
 
+
+The REAL Reason 2XKO Died...
 ~12 min mark: [https://youtu.be/vtnhTwAiHwI?si=rBBK2gjjgceNMBd3](https://youtu.be/vtnhTwAiHwI?si=rBBK2gjjgceNMBd3)
 - Its marketing was only aimed at the core FGC, not the general public.
 - The game was made for fighting game players.
@@ -331,7 +367,8 @@ Brian_F ("2XKO - What Went Wrong With Riot's League of Legends Fighting Game"): 
 - SF6 sounds better, according to Brian.
 - It wasn't good enough for fighting game players.
 - Tag fighters are harder to make.
-https://youtu.be/69SX2m7r-F8?si=yPzf4S9_EW2AmxoU Diaphone
+really bad news for 2xko: Diaphone
+https://youtu.be/69SX2m7r-F8?si=yPzf4S9_EW2AmxoU 
 - believes free to play is the right monetization strategy
 - best net code 
 - lots of depth liked the parry and rewarded game sense
@@ -345,6 +382,7 @@ https://youtu.be/69SX2m7r-F8?si=yPzf4S9_EW2AmxoU Diaphone
 - shop and monetization was bad 
 - cant play cross region 
 - fuzes were ok 
+Why Riot Killed 2XKO in 7 Months
 https://youtu.be/w4kB616haYk?si=_t2125vsS3chUIaB
 - The brothers who made rollback netcode and Evo tried to make their own game and were acquired by Riot. They also wanted to remove skill execution.
 - Riot was a second mover in the genre and removed some of the friction for new players to the genre.
@@ -375,6 +413,7 @@ https://youtu.be/w4kB616haYk?si=_t2125vsS3chUIaB
 - At CEO, the game was small; Marvel Tokon also arrived around then.
 - 2XKO said it's "time to die" and refunded the game.
 - One of the devs wanted to make a game that was interesting rather than a success — a fun game was his job, profitable was not, and he also wasn't in a leadership role.
+You’re Wrong About Free Fighting Games.
 https://youtu.be/pmKFVjvCfVc?si=nk-PzEsB3VPCFsvV thyphoonbh
 - its a long term thing for the free to play games
 - brawlhalla it was already doing when when it was acquired 
@@ -383,18 +422,24 @@ https://youtu.be/pmKFVjvCfVc?si=nk-PzEsB3VPCFsvV thyphoonbh
 https://youtu.be/WYjUJij4jME?si=J47H5tACROkLfoTb
 - the game needs to just work and function properly 
 - just make a game that just works 
+https://youtu.be/H9KBC5DtIZc?si=5r65Y3FBmPF9p7TC
+- dramatic battle a 2 v 1 mode to unlock some things that is pve
 
 should games stop using motion inputs 
 	https://youtu.be/ytIXKtoEmT4?si=KDM9tf-3rsUSqZII
 	much of the fighting games moved from very varied motion but it seems they are mostly consolidating to qc. motion inputs if they have them should have a slight benefit witch sf6 did. if dp is down down it must auto correct the direction witch makes it way stronger. auto combos are good and are fair to exist. auto combos make cool stuff happen more. have the option for both modern and classic controls
-# summary for 2xko dies notes
+
+neat a poll on why people pick their characters http://youtube.com/post/Ugkx3-YSTnYXqlcfjs7qLZ22-DsCYNLX2t_c?si=TJmi7TzbBAWkui3W
+
+modern controls are getting very scary https://www.youtube.com/watch?v=LjWBCWOvHLQ
+	argues for why modern chun li is starting to get stronger than classic he missed the point that chun also as her level 2 on block witch is strong. the issue i see is that the reactions and time of the input being removed increases the strength of the attacks a dp has the same strength as a regular anti air. suppers take a minimum of 6 frames less and even then a real person needs to use more than that just to input
+## summary for 2xko dies notes
 the game was a niche in a niche that was made for the core fgc audience only and not made with any content geared towards new players. it had a few good ideas like how the netcode was done and fuzes but failed in execution of so many other things. monetization was badly designed. the knowledge of the games release was its never coming out or the game is dead before its out because half the team is gone. no tie in to the brand of league of legends. the patch cycle had a 2 patches delay from each other and was heavily influenced by twitter. riot also wanted to kill it from the look of it. it wasn't working on console nor on steam and had kernel level anti cheat. overall a bad product
-=======
->>>>>>> 32c5fff (improvemnts from core added file renames to snake case needed and exports should be checked)
+
 ## emergent game play videos
 lets look a this and see how we can track these
 	1.  sajam video # 25, 33
-	2. Maximilian - **i like  my games... loose - emergent game play 'real talk'**. more options the more decisions the more emergent game play. loose allows many cancels at any point part of the moves tight game play very specific options skull girls lets you pick what the assist move input is. if 2 people play akuma in different ways then its really loose the loose games make things last longer to figure things out  morph mode is a loose system
+	2. Maximilian - **i like my games... loose - emergent game play 'real talk'**. more options the more decisions the more emergent game play. loose allows many cancels at any point part of the moves tight game play very specific options skull girls lets you pick what the assist move input is. if 2 people play akuma in different ways then its really loose the loose games make things last longer to figure things out  morph mode is a loose system
 ## sajam play list of stuff up to 8 years ago I should watch
 video numbered some may have been watched already
     https://www.youtube.com/playlist?list=PL6Zpep0TMBYTKddT-qgPmHIfx8fQ6tMRW
@@ -489,4 +534,4 @@ interesting tools
 	https://www.youtube.com/watch?v=b2W8FhHg4Sg
 	a guy made combo tree and combo finding tools for max damage
 	a card game flow chart tool
-	a brute force tool seems interesting but i don't know how to code it
+	a brute force tool seems interesting but I don't know how to code it

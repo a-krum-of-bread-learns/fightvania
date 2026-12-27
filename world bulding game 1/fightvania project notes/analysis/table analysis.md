@@ -76,3 +76,13 @@ buttion usage method
 | umvc3                | 206          | 1.7k     |
 | tekken 8             | 8k           | 46k      |
 | dragon ball fighterz | 600          | 44k      |
+
+
+## does it have a dedicated jump button summary notes
+see the ods file in analysis folder 
+
+| game               | ternairy   |
+| ------------------ | ---------- |
+| clasical fgc games | no         |
+| platform fighters  | the option |
+|                    |            |

@@ -58,7 +58,7 @@ signal jump_signal(direction: Vector2)
 
 ## prints all relevant player state values for debugging
 func state_print() -> void:
-	print("dash: " + str(host.is_dashing))
+
 	print("jumping: " + str(host.is_jumping))
 	print("attacking: " + str(host.is_attacking))
 	print("crouch: " + str(host.is_crouching))
@@ -256,7 +256,7 @@ func _physics_process(_delta: float) -> void:
 
 	# input_filter runs after chose_action3 so the buffer read by chose_action3
 	# reflects last frame's inputs, not the current frame being built
-	#if host.is_dashing == false:
+
 	chose_action3()
 	if host.is_attacking == false:
 		host.primary_hurt_box_manager()

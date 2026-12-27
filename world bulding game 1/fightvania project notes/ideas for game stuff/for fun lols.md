@@ -7,10 +7,14 @@ rin penrose
 	the (year the game released) video game
 	the thing that kills you and kills you instantly
 	ok this time for sure 
+	name something 32 terabyte hard drive, concussion, wheel
+	
 
 rtgame
 	the drift queen daisy
 	make john difficulty you have 1 hp or use your streamer name rin / dan or suffer as john
+	helping 
+	drift king shut up
 
 make petting the dog or the cat or catsune initiates boss music from the action of petting
 add an ad read for my own stuff or just show off my home made plushie 

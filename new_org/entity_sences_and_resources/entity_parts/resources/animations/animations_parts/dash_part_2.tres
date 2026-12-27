@@ -1,16 +1,19 @@
-[gd_resource type="Resource" script_class="AnimationResource" format=3 uid="uid://ddp2dgmh0djlv"]
+[gd_resource type="Resource" script_class="ProjectileAnimationResource" format=3 uid="uid://ddp2dgmh0djlv"]
 
-[ext_resource type="Script" uid="uid://sx7qv8babvbw" path="res://new_org/systems/resource_scripts/animation_resource.gd" id="1_hechy"]
-[ext_resource type="Curve" uid="uid://c42e5g30q0cp2" path="res://new_org/entity_sences_and_resources/entity_parts/resources/animations/curves/constant_velocity.tres" id="2_brx13"]
+[ext_resource type="Script" uid="uid://sx7qv8babvbw" path="res://new_org/systems/resource_scripts/projectile_animation_resource.gd" id="1_hechy"]
 
 [sub_resource type="Curve" id="Curve_hechy"]
 _data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.8, 0), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
 point_count = 3
 
+[sub_resource type="Curve" id="Curve_8f20k"]
+_data = [Vector2(0, 0), 0.0, 1.0, 0, 1, Vector2(1, 1), 1.0, 0.0, 1, 0]
+point_count = 2
+
 [resource]
 script = ExtResource("1_hechy")
 smoothing_curve_x = SubResource("Curve_hechy")
-smoothing_curve_y = ExtResource("2_brx13")
+smoothing_curve_y = SubResource("Curve_8f20k")
 time_in_frames = 10
 displacement = Vector2(50, 0)
 metadata/_custom_type_script = "uid://sx7qv8babvbw"

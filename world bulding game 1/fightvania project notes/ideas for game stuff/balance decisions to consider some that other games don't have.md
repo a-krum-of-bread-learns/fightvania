@@ -15,7 +15,8 @@
 - combo length based decay adjusting how fast the player falls 
 - hitboxes with no shape to force a punish counter state without an active frame
 - chip damage to prevent too much strong defense
-- adjusting the combos so that the number of speical moves for max danage is low loike 2 or 3 max comparted to things like sf6 where its very high like 8 for jp
+- adjusting the combos so that the number of special moves for max damage is low like 2 or 3 max compared to things like sf6 where its very high like 8 for jp
+
 
 
 
@@ -44,6 +45,10 @@ how the heck do i want turning around to work / qcb and other back moves to work
 	- move has turn around property and cancel able (universal back attack) when the move is used turn around during the attack and so you'd get a forward special move
 	- move is cancel able without turn around property (down back and up back and some down or up attacks) you'd get a back special move 
 3 hit auto combo that gives good oki as the default rapid beat /rapid beat ender on the ground. cooler thing in the air require a bit more execution
+
+how to balance modern that still keeps the hype
+	input delay /extra ghost startup frames that add  some frames but don't affect wake up options and they would be balanced relavie to the regualr motion on a (min +2)/3
+	damage reduction 
 
 directional thows with more purpose than left or right
 	- side switch + 5 far(back)

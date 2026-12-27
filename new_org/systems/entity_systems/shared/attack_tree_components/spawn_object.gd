@@ -15,6 +15,7 @@ class_name SpawnObject extends Node2D
 @export var max_alowed_to_exist: int = 1 ## curently set to 1 onlt if used on a player
 @export var overwrite_on_max: bool = false
 @export var position_offset: Vector2 = Vector2.ZERO
+@export var start_direction_is_right: bool
 var spawned_objects: Array
 
 ## Spawns [member thing_to_spawn] at this node's position, offset by [member position_offset]
@@ -34,5 +35,6 @@ func spawn(is_facing_right: bool):
 	spawned_objects.append(spawned)
 	self.add_child(spawned)
 	(spawned as Node2D).top_level = true
-	(spawned as Node2D).global_position = self.global_position + Vector2(position_offset.x*(int(is_facing_right)*2-1), position_offset.y)
-	
+	(spawned as Node2D).global_position = self.global_position + Vector2(position_offset.x*HelperFuncs.facing_sign(is_facing_right), position_offset.y)
+	if spawned is ProjectileArea:
+		spawned.launch(start_direction_is_right,null)

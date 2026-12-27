@@ -4,9 +4,11 @@
 [ext_resource type="Resource" uid="uid://3x15qdhxammi" path="res://new_org/entity_sences_and_resources/entity_parts/resources/player_resources/agent_stats.tres" id="2_m8xwp"]
 [ext_resource type="Script" uid="uid://b8564hciniqu3" path="res://new_org/systems/entity_systems/shared/stun_manager.gd" id="3_efw5k"]
 [ext_resource type="PackedScene" uid="uid://btufeyfuqt18p" path="res://new_org/entity_sences_and_resources/entity_parts/primary_boxes/defult_primary_hurt_boxes.tscn" id="3_m8xwp"]
+[ext_resource type="Resource" uid="uid://cl6sk81wl6pra" path="res://new_org/entity_sences_and_resources/entity_parts/resources/animations/animations_parts/default_stuns.tres" id="5_mt4ic"]
 [ext_resource type="Script" uid="uid://dd0phg7lcqqps" path="res://new_org/systems/entity_systems/shared/gravity.gd" id="5_wr0em"]
 [ext_resource type="Texture2D" uid="uid://dxxtu2redxtmm" path="res://icon.svg" id="6_lx4nb"]
 [ext_resource type="Script" uid="uid://bpcoafuum2ks1" path="res://new_org/systems/ui/simple_health_bar.gd" id="7_m8xwp"]
+[ext_resource type="Script" uid="uid://dkcpf17p5e1wj" path="res://new_org/systems/entity_systems/shared/player_animation_tool.gd" id="9_ltorn"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7li3v"]
 size = Vector2(16, 32)
@@ -28,7 +30,7 @@ gradient = SubResource("Gradient_m8xwp")
 width = 16
 height = 4
 
-[node name="hurt able" type="CharacterBody2D" unique_id=373821748 node_paths=PackedStringArray("primary_boxes_and_sprites", "stun_manager", "health_component")]
+[node name="hurt able" type="CharacterBody2D" unique_id=373821748 node_paths=PackedStringArray("primary_boxes_and_sprites", "stun_manager", "health_component", "player_animation_tool")]
 collision_layer = 0
 collision_mask = 3
 script = ExtResource("1_wr0em")
@@ -36,6 +38,7 @@ stats = ExtResource("2_m8xwp")
 primary_boxes_and_sprites = NodePath("Player primary hurtboxes and sprites")
 stun_manager = NodePath("StunManager")
 health_component = NodePath("simple health bar")
+player_animation_tool = NodePath("PlayerAnimationTool")
 metadata/_custom_type_script = "uid://bssckwpf2obbe"
 
 [node name="Player primary hurtboxes and sprites" parent="." unique_id=994631848 node_paths=PackedStringArray("host") instance=ExtResource("3_m8xwp")]
@@ -47,13 +50,12 @@ debug_color = Color(0, 0, 1, 0.686275)
 
 [node name="StunManager" type="Node" parent="." unique_id=1789624980 node_paths=PackedStringArray("host")]
 script = ExtResource("3_efw5k")
-enabled = true
+default_stuns = ExtResource("5_mt4ic")
 host = NodePath("..")
 metadata/_custom_type_script = "uid://b8564hciniqu3"
 
 [node name="Gravity" type="Node" parent="." unique_id=578468248 node_paths=PackedStringArray("host")]
 script = ExtResource("5_wr0em")
-enabled = true
 host = NodePath("..")
 metadata/_custom_type_script = "uid://dd0phg7lcqqps"
 
@@ -73,3 +75,8 @@ texture_under = SubResource("GradientTexture2D_juid5")
 texture_progress = SubResource("GradientTexture2D_q2ic0")
 script = ExtResource("7_m8xwp")
 host = NodePath("..")
+
+[node name="PlayerAnimationTool" type="Node" parent="." unique_id=2122862421 node_paths=PackedStringArray("player")]
+script = ExtResource("9_ltorn")
+player = NodePath("..")
+metadata/_custom_type_script = "uid://dkcpf17p5e1wj"

@@ -4,10 +4,10 @@
 [ext_resource type="Script" uid="uid://dls3atlfdqo1s" path="res://new_org/systems/entity_systems/shared/attack_tree_components/frame.gd" id="2_hslo8"]
 [ext_resource type="Script" uid="uid://ckkq3f3j2wj34" path="res://new_org/systems/entity_systems/shared/attack_tree_components/projectile_area.gd" id="3_fxeu5"]
 [ext_resource type="Texture2D" uid="uid://c7wailodkfh8r" path="res://new_org/art/copy right free art assets/stating_stick.png" id="3_gctcy"]
-[ext_resource type="Script" uid="uid://sx7qv8babvbw" path="res://new_org/systems/resource_scripts/animation_resource.gd" id="4_gctcy"]
+[ext_resource type="Script" uid="uid://sx7qv8babvbw" path="res://new_org/systems/resource_scripts/projectile_animation_resource.gd" id="4_gctcy"]
 [ext_resource type="Script" uid="uid://bb1wtn63y7sur" path="res://new_org/systems/resource_scripts/hitbox_data_resouce.gd" id="5_ltga2"]
 [ext_resource type="Script" uid="uid://dkek8a7podljt" path="res://new_org/systems/entity_systems/shared/frame_timer_compnent.gd" id="6_bsih0"]
-[ext_resource type="Script" uid="uid://ia0tuvmco8v8" path="res://new_org/systems/entity_systems/shared/animation_tool.gd" id="7_wxbti"]
+[ext_resource type="Script" uid="uid://ia0tuvmco8v8" path="res://new_org/systems/entity_systems/shared/projectile_animation_tool.gd" id="7_wxbti"]
 [ext_resource type="Texture2D" uid="uid://d3ouypsble60q" path="res://new_org/art/copy right free art assets/electic_ball.png" id="8_hslo8"]
 
 [sub_resource type="Curve" id="Curve_5m182"]

@@ -28,7 +28,7 @@ class_name Frame extends Node2D
 var box_shapes: Array[CollisionShape2D] ## 2 layers down in the forced structor are CollisionShape2D refrenced here
 var spawners: Array[SpawnObject]
 var sprites_array: Array[Sprite2D]
-@onready var attack_manager: AttackManager = self.get_parent().get_parent()
+@onready var attack_manager: AttackManager = self.get_parent().get_parent()#TODO have attack manger assign its self
 signal reqest_rename
 #TODO add use default sprite support
 #region game code
@@ -60,7 +60,7 @@ func set_frame_disabled(value: bool):
 		shape.visible = !value
 	for sprite in sprites_array:
 		sprite.visible = !value
-	if value:
+	if !value:
 		for spawner in spawners:
 			spawner.spawn(attack_manager.host.is_facing_right)
 			
@@ -113,13 +113,13 @@ func add_new_hit_box():
 func add_new_projectile_box(): 
 	var projectile_box: ProjectileArea = ProjectileArea.new()
 	var frame_timer: FrameTimer = FrameTimer.new()
-	var animation_tool: AnimationTool = AnimationTool.new()
+	var animation_tool: ProjectileAnimationTool = ProjectileAnimationTool.new()
 	add_child(projectile_box) 
 	projectile_box.add_child(frame_timer)
 	frame_timer.name = "frame timer"
 	projectile_box.timer = frame_timer
 	projectile_box.add_child(animation_tool)
-	animation_tool.thing_to_animate = projectile_box
+	animation_tool.projectile = projectile_box
 	animation_tool.name = "projectile animateor"
 	projectile_box.owner = get_tree().edited_scene_root
 	frame_timer.owner = get_tree().edited_scene_root

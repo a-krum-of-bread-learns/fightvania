@@ -2,14 +2,15 @@
 
 [ext_resource type="Script" uid="uid://bssckwpf2obbe" path="res://new_org/systems/entity_systems/base_classes/entity_base.gd" id="1_8l8eb"]
 [ext_resource type="Resource" uid="uid://3x15qdhxammi" path="res://new_org/entity_sences_and_resources/entity_parts/resources/player_resources/agent_stats.tres" id="2_vnudt"]
-[ext_resource type="Script" uid="uid://ia0tuvmco8v8" path="res://new_org/systems/entity_systems/shared/animation_tool.gd" id="3_hocd5"]
 [ext_resource type="Script" uid="uid://b8564hciniqu3" path="res://new_org/systems/entity_systems/shared/stun_manager.gd" id="4_fa8jb"]
+[ext_resource type="Resource" uid="uid://cl6sk81wl6pra" path="res://new_org/entity_sences_and_resources/entity_parts/resources/animations/animations_parts/default_stuns.tres" id="4_xcibu"]
 [ext_resource type="Script" uid="uid://tmh27lp4axxe" path="res://new_org/systems/entity_systems/shared/scale.gd" id="5_hrbsn"]
 [ext_resource type="Script" uid="uid://dkek8a7podljt" path="res://new_org/systems/entity_systems/shared/frame_timer_compnent.gd" id="6_wg58f"]
 [ext_resource type="Script" uid="uid://dd0phg7lcqqps" path="res://new_org/systems/entity_systems/shared/gravity.gd" id="7_q3phk"]
 [ext_resource type="Script" uid="uid://b4pafhiqf6us2" path="res://new_org/systems/entity_systems/cpu_systems/self_combo_tracker.gd" id="8_2at12"]
 [ext_resource type="Script" uid="uid://6xwe037j5sj4" path="res://new_org/systems/entity_systems/cpu_systems/enemy_logic.gd" id="9_k0bdp"]
 [ext_resource type="Resource" uid="uid://3c1b4qm108yn" path="res://new_org/entity_sences_and_resources/entity_parts/resources/CPU_settings/far_zoner_settings.tres" id="10_a6mv1"]
+[ext_resource type="Script" uid="uid://dkcpf17p5e1wj" path="res://new_org/systems/entity_systems/shared/player_animation_tool.gd" id="11_33dtd"]
 [ext_resource type="Script" uid="uid://bpcoafuum2ks1" path="res://new_org/systems/ui/simple_health_bar.gd" id="11_sm0k2"]
 [ext_resource type="Script" uid="uid://c8qc0j10c563q" path="res://new_org/systems/entity_systems/shared/attack_tree_components/attack_manager.gd" id="12_ccegc"]
 [ext_resource type="PackedScene" uid="uid://btufeyfuqt18p" path="res://new_org/entity_sences_and_resources/entity_parts/primary_boxes/defult_primary_hurt_boxes.tscn" id="12_vnudt"]
@@ -43,7 +44,7 @@ colors = PackedColorArray(1, 1, 1, 0.49803922)
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_xcibu"]
 gradient = SubResource("Gradient_33dtd")
 
-[node name="enemy base2" type="CharacterBody2D" unique_id=518042812 node_paths=PackedStringArray("primary_boxes_and_sprites", "stun_manager", "attack_manager", "scale_component", "health_component")]
+[node name="enemy base2" type="CharacterBody2D" unique_id=518042812 node_paths=PackedStringArray("primary_boxes_and_sprites", "stun_manager", "attack_manager", "scale_component", "health_component", "player_animation_tool")]
 collision_layer = 0
 script = ExtResource("1_8l8eb")
 stats = ExtResource("2_vnudt")
@@ -52,6 +53,7 @@ stun_manager = NodePath("folder to not be scaled/StunManager")
 attack_manager = NodePath("folder to be scaled/AttackManager")
 scale_component = NodePath("folder to not be scaled/Scale")
 health_component = NodePath("folder to not be scaled/simple health bar")
+player_animation_tool = NodePath("folder to not be scaled/PlayerAnimationTool")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=103021113]
 position = Vector2(0, 8)
@@ -59,14 +61,9 @@ shape = SubResource("CapsuleShape2D_hxi14")
 
 [node name="folder to not be scaled" type="Node2D" parent="." unique_id=401095005]
 
-[node name="AnimationTool" type="Node" parent="folder to not be scaled" unique_id=577974913 node_paths=PackedStringArray("thing_to_animate")]
-script = ExtResource("3_hocd5")
-thing_to_animate = NodePath("../..")
-metadata/_custom_type_script = "uid://ia0tuvmco8v8"
-
-[node name="StunManager" type="Node" parent="folder to not be scaled" unique_id=1609257829 node_paths=PackedStringArray("player_animation_tool", "host")]
+[node name="StunManager" type="Node" parent="folder to not be scaled" unique_id=1609257829 node_paths=PackedStringArray("host")]
 script = ExtResource("4_fa8jb")
-player_animation_tool = NodePath("../AnimationTool")
+default_stuns = ExtResource("4_xcibu")
 host = NodePath("../..")
 metadata/_custom_type_script = "uid://b8564hciniqu3"
 
@@ -111,6 +108,11 @@ texture_progress = SubResource("GradientTexture2D_wf3xy")
 script = ExtResource("11_sm0k2")
 host = NodePath("../..")
 
+[node name="PlayerAnimationTool" type="Node" parent="folder to not be scaled" unique_id=2118509475 node_paths=PackedStringArray("player")]
+script = ExtResource("11_33dtd")
+player = NodePath("../..")
+metadata/_custom_type_script = "uid://dkcpf17p5e1wj"
+
 [node name="folder to be scaled" type="Node2D" parent="." unique_id=1146947319]
 
 [node name="boss folder" type="Node2D" parent="folder to be scaled" unique_id=511238329]
@@ -145,9 +147,8 @@ hit_from_inside = true
 [node name="Primary hurtboxes and sprites" parent="folder to be scaled" unique_id=994631848 node_paths=PackedStringArray("host") instance=ExtResource("12_vnudt")]
 host = NodePath("../..")
 
-[node name="AttackManager" type="Node2D" parent="folder to be scaled" unique_id=1268911525 node_paths=PackedStringArray("animation_tool", "host")]
+[node name="AttackManager" type="Node2D" parent="folder to be scaled" unique_id=1268911525 node_paths=PackedStringArray("host")]
 script = ExtResource("12_ccegc")
-animation_tool = NodePath("../../folder to not be scaled/AnimationTool")
 host = NodePath("../..")
 metadata/_custom_type_script = "uid://c8qc0j10c563q"
 

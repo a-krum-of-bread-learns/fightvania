@@ -19,15 +19,15 @@
 ##         ├── ProjectileArea
 ##         │   ├── CollisionShape2D
 ##         │   └── Sprite2D (optional)
-##         └── Sprite2D (optional)
+##         ├─── Sprite2D (optional)         
+##         └─── spawn object
 ## [/codeblock][br]
 ## Reads [member host]'s collision layer/mask settings and applies them to every
 ## hitbox/hurtbox found under this node on [method _ready]. Also links each hurtbox's
 ## [member HurtBoxArea.health] and [member HurtBoxArea.stun_manager] to [member host]'s
 ## own components, so individual [Attack] scenes never need those references set manually.[br][br]
 ## Calling [method start_attack] while [member host.is_attacking] is already true cancels
-## the current attack, disabling its active frame and resetting both attacks via
-## [method reset_values]. Combo/special cancel conditions (see [member Attack.can_combo],
+## the current attack, disabling its active frame and resetting both attacks. Combo/special cancel conditions (see [member Attack.can_combo],
 ## [member Attack.can_speical_cancel]) are checked by the calling node such as [InputManager]
 ## and [EnemyLogic], not this class.[br][br]
 ## When a [HitBoxArea] under this manager successfully hits something, it emits its own
@@ -44,32 +44,25 @@ class_name AttackManager extends Node2D
 @export var clear_button2: bool = false## tool buttion 3 for insurence 
 @export var clear_button3: bool = false## tool buttion 3 for insurence 
  
-
 @export_category("dont touch")
 @export_group("dont touch")
-@export var animation_tool: AnimationTool
 @export var host: EntityBase ## this is here to be an easy refence for child nodes
-var hit_expetions: Array[EntityBase] ## prevents hitting the same thing twice with one attack 
 var current_attack: Attack
 
 ## Emitted when this manager's [HitBoxArea] hits an entity, passed along via
 ## [method _on_has_hit] so other systems can react without a direct [HitBoxArea] reference.
 signal has_hit_signal_attack_manger(entity: EntityBase, blocked: bool)
 
-
-func start_animation(is_facing_right: bool, animation_stuff: Array[AnimationResource]):
-		animation_tool.animate(
-			is_facing_right,
-			animation_stuff,
-			current_attack.keep_momnetum_of_tween_start_x,
-			current_attack.keep_momnetum_of_tween_start_y,
-			current_attack.keep_momnetum_of_tween_end_x,
-			current_attack.keep_momnetum_of_tween_end_y)
+func start_animation(is_facing_right: bool, animation_stuff: Array[PlayerAnimationResource]):
+	host.player_animation_tool.start_animation(is_facing_right,
+		animation_stuff,
+		current_attack.keep_momnetum_of_tween_end_x,
+		current_attack.keep_momnetum_of_tween_end_y,
+		)
 		
 ## sets the hurtboxes to link with the health compnet and stun manager
 func _ready():
-	if (HelperFuncs.check_if_null(host, "AttackManager host", self)
-	or HelperFuncs.check_if_null(animation_tool, "animation tool ", self)):
+	if (HelperFuncs.check_if_null(host, "AttackManager host", self)):
 		return
 	for child in get_children():
 		if child is Attack:
@@ -83,6 +76,8 @@ func _ready():
 				box = frame.get_hitboxarea()
 				if box:
 					box.collision_mask = host.hit_box_mask
+					box.attacker_to_exclude = host
+					box.is_grounded_check = host.is_on_floor
 					if not box.has_hit_signal.is_connected(_on_has_hit):
 						box.has_hit_signal.connect(_on_has_hit)
 					
@@ -125,11 +120,7 @@ func get_frames_remaining():
 #endregion
 
 
-## resets the attack prorpreties and clears [member hit_exeptions]
-func reset_values(attack: Attack):
-	hit_expetions.clear()
-	attack.reset()
-	
+
 ## starts an attack and sets [member host.is_attacking]
 func start_attack(an_attack: Attack):
 	if host.is_stuned: return
@@ -138,8 +129,8 @@ func start_attack(an_attack: Attack):
 		push_error("AttackManager: tried to start a null attack")
 		return
 	if current_attack: 
-		reset_values(current_attack)
-	reset_values(an_attack)
+		current_attack.reset()
+	an_attack.reset()
 	host.is_attacking = true
 	current_attack = an_attack
 		
@@ -156,10 +147,12 @@ func continue_attack():
 		return
 	if current_attack.frames.is_empty():
 		push_error("AttackManager: attack has no frames in " + current_attack.name)
+		current_attack.reset()
+		host.is_attacking =false
 		return
 	#print(current_attack.active_frame)
 	if host.is_stuned:
-		reset_values(current_attack)
+		current_attack.reset()
 		host.is_attacking = false
 		return
 
@@ -170,14 +163,10 @@ func continue_attack():
 		host.is_attacking = false
 		if previous_frame:
 			previous_frame.set_frame_disabled(true)
-		reset_values(current_attack)
+		current_attack.reset()
 	else:
 		if previous_frame:
 			previous_frame.set_frame_disabled(true)
-			#REFACTOR fix is if for the propblem that when attack mvoves to the next frame node the prodectile is disbaled for 1 frame
-			var previous_frame_projectilearea = previous_frame.get_projectileboxarea()
-			if previous_frame_projectilearea is ProjectileArea:
-				previous_frame_projectilearea.enable_disable_boxes()
 		current_frame.set_frame_disabled(false)
 		current_attack.active_frame += 1
 		
@@ -189,14 +178,17 @@ func continue_attack():
 		for node in current_attack.frames[current_attack.active_frame-1].get_children():
 			if node is ProjectileArea:
 				print("PROJECTILE FOUND ON FRAME: ", current_attack.active_frame-1)
-				node.is_active = true
+				node.launch(host.is_facing_right,host)
 				current_attack.frames[current_attack.active_frame-1].set_frame_disabled(false)
 
 ## doesnt re-emit if their is no enity 
 func _on_has_hit(entity: EntityBase, is_blocked: bool):
+	for hitbox in current_attack.hitboxes:
+		hitbox.hit_exeptions_local.append(entity)
 	current_attack.has_hit = true
 	OnHitAudioManager.play_hit_sound(current_attack.hit_sound)
-	start_animation(host.is_facing_right, current_attack.animation_stuff)
+	if current_attack.has_forced_follow_up:
+		start_animation(host.is_facing_right, current_attack.animation_stuff)
 	if entity == null:
 		return
 	has_hit_signal_attack_manger.emit(entity,is_blocked)

@@ -9,6 +9,7 @@ class_name HurtBoxArea extends Area2D
 ## default in the [method fix_color] fuction if the value is changed
 @export var fix_color_buttion: bool = false
 
+#TODO remove health and stun manger and repace with host 
 var health: SimpleHealthBar ##see Health [Health]
 var stun_manager: StunManager ##see StunManager [StunManager]
 func _ready() -> void:
@@ -23,6 +24,7 @@ func add_new_hurt_box():
 	hurt_box.debug_color= Color8(0,0,255,100)
 	print("added hurt_box")
 	add_hurt_box_shape = false
+	
 	
 ##tool script fixes [member CollisionShape2D.debug_color] to defult 
 func fix_color():

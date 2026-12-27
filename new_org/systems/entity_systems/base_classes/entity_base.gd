@@ -14,9 +14,9 @@ var is_blocking: bool = false
 var is_attacking: bool = false
 var is_stuned: bool = false
 var is_falling: bool = true
-var is_dashing: bool = false
 var is_jumping: bool = false
 var is_crouching: bool = false
+var is_animating: bool = false
 @export var stats: EntityStats
 @export_enum("player:4" , "enemy:2") var hurt_box_layer: int = 2 ##eneimes hurt on 2 player hurts on 4 use 6 to hurt both
 @export_enum("player:2" , "enemy:4") var hit_box_mask: int = 4 ##eneimes hit on 4 player hits on 2 use 6 to hit both
@@ -27,15 +27,15 @@ var is_crouching: bool = false
 @export var attack_manager: AttackManager
 @export var scale_component: Scale
 @export var health_component: SimpleHealthBar
-
 @export var simple_damage_effect: SimpleDamageNumberEffect
 @export var control_node: BehaviourBase ## if enemy use [EnemyLogic] if player use [InputManager]
 @export var combo_tracker: SelfComboTracker
+@export var player_animation_tool: PlayerAnimationTool
 @export var on_screen_combo_tracker: ComboCounterDisplay
 #@export_enum("player_layers:1", "enemy_layers:2") var layers = 2# this didnt work well
 @export_enum("error:-1","LOW:1","ALL:2","OVERHEAD:3") var block_type: int = 3
 enum BLOCK_TYPE {LOW=1, ALL=2, OVER=3} ## type of block
-var tween: Tween = null
+
 
 
 func _ready() -> void:
@@ -45,6 +45,7 @@ func _ready() -> void:
 	HelperFuncs.check_if_null(attack_manager, "attack_manager", self)
 	HelperFuncs.check_if_null(scale_component, "scale_component", self)
 	HelperFuncs.check_if_null(primary_boxes_and_sprites, "primary_boxes_and_sprites", self)
+	HelperFuncs.check_if_null(player_animation_tool, "animation tool ", self)
 	if override_primary_boxes_and_sprites:
 		primary_boxes_and_sprites.queue_free()
 		primary_boxes_and_sprites = override_primary_boxes_and_sprites
@@ -60,11 +61,12 @@ func get_frames_remaining() -> int:
 	return 0
 
 func _physics_process(_delta):
+	print_states_on_change()
 	#print(self.name + " velocity " + str(self.velocity))
-	#print(self.name + " posion " + str(self.global_position))
+	print(self.name + " posion " + str(self.global_position))
 	#print(self.name + " block type  " + str(self.block_type))
 	move_and_slide()
-
+	
 func primary_hurt_box_manager():
 	if is_on_floor() and is_crouching:
 		primary_boxes_and_sprites.disable_all_pimary_boxes_exluding(primary_boxes_and_sprites.crouching_hurt_box)
@@ -75,12 +77,11 @@ func primary_hurt_box_manager():
 	elif not is_on_floor():
 		primary_boxes_and_sprites.disable_all_pimary_boxes_exluding(primary_boxes_and_sprites.airborne_hurt_box)
 		
-# TODO could be a move towards like how celeste does it 
-#FIXME a cutscene is jumped out of when it ends and can be dashed out of whne dashed into 
+
 func cutsecene_start():
 	is_falling = false
 	is_jumping = false
-	is_dashing = false
+
 	velocity = Vector2.ZERO
 	control_node.enabled = false
 	if control_node is InputManager:
@@ -94,3 +95,19 @@ func cutsecene_end():
 	control_node.enabled = true
 	
 	
+
+
+
+# prints this entity's state flags on one line, prefixed with its node name
+func print_states() -> void:
+	print("%s | facing_right:%s blocking:%s attacking:%s stuned:%s falling:%s jumping:%s crouching:%s animating:%s" % [
+		name, is_facing_right, is_blocking, is_attacking, is_stuned, is_falling, is_jumping, is_crouching, is_animating])
+	
+var _last_states: Array = []
+
+func print_states_on_change() -> void:
+	var now: Array = [is_facing_right, is_blocking, is_attacking, is_stuned, is_falling, is_jumping, is_crouching, is_animating]
+	if now == _last_states:
+		return
+	_last_states = now
+	print_states()

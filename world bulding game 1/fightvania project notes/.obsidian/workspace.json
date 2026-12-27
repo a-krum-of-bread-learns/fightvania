@@ -4,21 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "08929ca2430057c3",
+        "id": "7de5daace79f8bb4",
         "type": "tabs",
         "children": [
           {
-            "id": "5721415b86187c56",
+            "id": "45bb0048a0de9061",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "TODO's/TODO list I done list for fighting game.md",
+                "file": "TODO's and change notes/change logs.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "TODO list I done list for fighting game"
+              "title": "change logs"
             }
           }
         ]
@@ -55,7 +58,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "head",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -79,8 +82,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -100,7 +102,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "TODO's/TODO list I done list for fighting game.md",
+                "file": "dev log stuff/videos/why is up jump.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -119,7 +121,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "TODO's/TODO list I done list for fighting game.md",
+                "file": "TODO's and change notes/TODO list I done list for fighting game.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -148,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "TODO's/TODO list I done list for fighting game.md",
+                "file": "TODO's and change notes/TODO list I done list for fighting game.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -175,10 +177,35 @@
       "bases:Create new base": false
     }
   },
-  "active": "5721415b86187c56",
+  "active": "45bb0048a0de9061",
   "lastOpenFiles": [
-    "TODO's/FIXME or known errors or anoinces.md",
-    "dev log stuff/dev log 1 script kinda.md",
-    "ideas for game stuff/balance decisions to consider some that other games don't have.md"
+    "TODO's and change notes/December schedule.md",
+    "TODO's and change notes/change logs.md",
+    "Pasted image 20261220094526.png",
+    "TODO's and change notes/TODO list I done list for fighting game.md",
+    "dev log stuff/videos/why is up jump.md",
+    "dev log stuff/videos script kinda.md",
+    "dev log stuff/videos/move list variable management and choose action.md",
+    "dev log stuff/videos",
+    "analysis/notes form 3000 and list of videos.md",
+    "ideas for game stuff/ideas for chars for their ability.md",
+    "dev log stuff/notes on usage since its still buggy.md",
+    "TODO's and change notes/FIXME or known errors or anoinces.md",
+    "ideas for game stuff/other games.md",
+    "ideas for game stuff/Events or alternate game modes and system ideas.md",
+    "ideas for game stuff/educational enemys.md",
+    "ideas for game stuff/balance decisions to consider some that other games don't have.md",
+    "analysis/analysis tools.md",
+    "analysis/testing page.md",
+    "analysis/facade notes and plan.md",
+    "analysis/table analysis.md",
+    "analysis/the need statements.md",
+    "analysis/frame by frame animation analysis.md",
+    "analysis/study people based on ELI 3000.md",
+    "self plays games.md",
+    "analysis/self plays games.md",
+    "analysis/questions that need answers.md",
+    "analysis/problem tree.md",
+    "what should I do regarding geting funding and who to publish/constraints"
   ]
 }

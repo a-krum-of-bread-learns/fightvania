@@ -16,4 +16,3 @@ func start_dialogue(new_text: Array[String]):
 func _input(event):
 	if event.is_action_pressed("LK and jump"):
 		progess_next.emit()
-	

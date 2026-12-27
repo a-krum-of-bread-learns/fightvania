@@ -170,6 +170,8 @@ just ideas
 		- core message: Do not become someone who only follows outputs, orders, or instructions. Learn enough to judge them., A fool follows answers. A student learns enough to judge them., You were never meant to obey me. You were meant to learn enough to judge me, You taught me not to follow outputs, orders, or instructions blindly. So now I am judging yours.
 	- an entire life ... for small things
 		- could be a story about my entire life journey from start to finish with the ending being the shortest and the build up being the entire story how I worked. a lot of people also dedicate them selves to 1 thing or a small set of things so it can resonate with them as well even if its detached form my life. for me my dedication is to allah and from that learning forever.
+	- to big to succeed
+		a story about no matter what you do you running the company can do anything to the level of high quality that gets the praise and attention of your audience because of the few key expectations and challenges of running a mega corp 
 i just think it funny
 	- you ain't (insert slang here) turns into person being extremely (insert slang here) to the point of absurdity  causing mass destruction and fighting Goku or something in the relevant (insert hobby/sport here)
 	- overly murderous and torturous description of a spa treatment

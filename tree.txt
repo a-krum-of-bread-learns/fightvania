@@ -1,0 +1,452 @@
+.
+├── addons
+│   ├── fightvania
+│   │   ├── 1_start_here
+│   │   │   ├── example_parts
+│   │   │   │   ├── add_inputs.gd
+│   │   │   │   ├── add_inputs.gd.uid
+│   │   │   │   ├── attack_1_basic.tscn
+│   │   │   │   ├── attack_2_movement.tscn
+│   │   │   │   ├── attack_3_spawnable object.tscn
+│   │   │   │   ├── attack_3_spwan object.tscn
+│   │   │   │   └── test_of_making_player.tscn
+│   │   │   ├── 1_set_input_map.tscn
+│   │   │   └── 2_example_open_me.tscn
+│   │   ├── fightvaina_auto_loads.gd
+│   │   ├── fightvaina_auto_loads.gd.uid
+│   │   └── plugin.cfg
+│   ├── gdscript_refactoring
+│   │   ├── plugin.cfg
+│   │   ├── qb_file_scanner.gd
+│   │   ├── qb_file_scanner.gd.uid
+│   │   ├── qb_gdscript_rename.gd
+│   │   ├── qb_gdscript_rename.gd.uid
+│   │   ├── qb_lsp_client.gd
+│   │   ├── qb_lsp_client.gd.uid
+│   │   ├── qb_references_panel.gd
+│   │   ├── qb_references_panel.gd.uid
+│   │   ├── qb_rename_dialog.gd
+│   │   ├── qb_rename_dialog.gd.uid
+│   │   ├── qb_scope_filter.gd
+│   │   ├── qb_scope_filter.gd.uid
+│   │   ├── qb_symbol_replacer.gd
+│   │   └── qb_symbol_replacer.gd.uid
+│   ├── simple_save_tool
+│   │   ├── example
+│   │   │   ├── example.gd
+│   │   │   ├── example.gd.uid
+│   │   │   ├── example.tscn
+│   │   │   ├── icon.svg
+│   │   │   ├── icon.svg.import
+│   │   │   ├── playerExample.gd
+│   │   │   └── playerExample.gd.uid
+│   │   ├── tool
+│   │   │   ├── save.gd
+│   │   │   ├── save.gd.uid
+│   │   │   ├── saveManager.gd
+│   │   │   └── saveManager.gd.uid
+│   │   ├── plugin.cfg
+│   │   ├── saveAutoload.gd
+│   │   └── saveAutoload.gd.uid
+│   └── Todo_Manager
+│       ├── doc
+│       │   └── images
+│       │       ├── example1.png
+│       │       ├── example1.png.import
+│       │       ├── example2.png
+│       │       ├── example2.png.import
+│       │       ├── Instruct1.png
+│       │       ├── Instruct1.png.import
+│       │       ├── Instruct2.png
+│       │       ├── Instruct2.png.import
+│       │       ├── Instruct3.png
+│       │       ├── Instruct3.png.import
+│       │       ├── Instruct4.png
+│       │       ├── Instruct4.png.import
+│       │       ├── Instruct5.png
+│       │       ├── Instruct5.png.import
+│       │       ├── TodoExternal.gif
+│       │       ├── TODO_Manager_Logo.png
+│       │       └── TODO_Manager_Logo.png.import
+│       ├── readme
+│       │   ├── CONTRIBUTING.md
+│       │   ├── READMECN.md
+│       │   └── README.md
+│       ├── UI
+│       │   ├── ColourPicker.tscn
+│       │   ├── Dock.tscn
+│       │   └── Pattern.tscn
+│       ├── ColourPicker.gd
+│       ├── ColourPicker.gd.uid
+│       ├── Current.gd
+│       ├── Current.gd.uid
+│       ├── Dock.gd
+│       ├── Dock.gd.uid
+│       ├── Pattern.gd
+│       ├── Pattern.gd.uid
+│       ├── plugin.cfg
+│       ├── plugin.gd
+│       ├── plugin.gd.uid
+│       ├── Project.gd
+│       ├── Project.gd.uid
+│       ├── todo.cfg
+│       ├── todo_class.gd
+│       ├── todo_class.gd.uid
+│       ├── todoItem_class.gd
+│       └── todoItem_class.gd.uid
+├── new_org
+│   ├── art
+│   │   ├── copy right free art assets
+│   │   │   ├── terain
+│   │   │   │   └── godot_icon_tile_set.tres
+│   │   │   ├── anti_air.png
+│   │   │   ├── anti_air.png.import
+│   │   │   ├── crouch_kick.png
+│   │   │   ├── crouch_kick.png.import
+│   │   │   ├── crouch.png
+│   │   │   ├── crouch.png.import
+│   │   │   ├── electic_ball.png
+│   │   │   ├── electic_ball.png.import
+│   │   │   ├── explosion.png
+│   │   │   ├── explosion.png.import
+│   │   │   ├── jab.png
+│   │   │   ├── jab.png.import
+│   │   │   ├── joypad_contols.png
+│   │   │   ├── joypad_contols.png.import
+│   │   │   ├── numpad_and_directons.png
+│   │   │   ├── numpad_and_directons.png.import
+│   │   │   ├── over_head_stick.png
+│   │   │   ├── over_head_stick.png.import
+│   │   │   ├── shoot_down.png
+│   │   │   ├── shoot_down.png.import
+│   │   │   ├── shoot_up.png
+│   │   │   ├── shoot_up.png.import
+│   │   │   ├── stating_stick.png
+│   │   │   ├── stating_stick.png.import
+│   │   │   ├── steel_grapling_hook.png
+│   │   │   ├── steel_grapling_hook.png.import
+│   │   │   ├── step_forward_baton_swing_low.png
+│   │   │   ├── step_forward_baton_swing_low.png.import
+│   │   │   ├── step forward baton swing normal.png
+│   │   │   ├── step forward baton swing normal.png.import
+│   │   │   ├── thumbnail.png
+│   │   │   └── thumbnail.png.import
+│   │   └── copy right free audio assets
+│   │       ├── freesound_community-luggage-drop-2-100495.mp3
+│   │       ├── freesound_community-luggage-drop-2-100495.mp3.import
+│   │       ├── freesound_community-punch-2-37333.mp3
+│   │       ├── freesound_community-punch-2-37333.mp3.import
+│   │       ├── session.mp3
+│   │       └── session.mp3.import
+│   ├── entity_sences_and_resources
+│   │   ├── entity_parts
+│   │   │   ├── attacks
+│   │   │   │   ├── electric_stun_projectile.tscn
+│   │   │   │   ├── fire_ball.tscn
+│   │   │   │   ├── floor_explosion.tscn
+│   │   │   │   ├── grapling_hook.tscn
+│   │   │   │   ├── grapple_followup.tscn
+│   │   │   │   ├── lazer.tscn
+│   │   │   │   ├── left_buttion_jab_(x)_lp.tscn
+│   │   │   │   ├── left_button_low_(x)_lp.tscn
+│   │   │   │   ├── left_button_overhead_(x)_lp.tscn
+│   │   │   │   ├── spawn_ice_block.tscn
+│   │   │   │   ├── spike_close.tscn
+│   │   │   │   ├── spike_far.tscn
+│   │   │   │   ├── spwan able ice block.tscn
+│   │   │   │   ├── up_buttion_anti_air_(y)_hp.tscn
+│   │   │   │   ├── up_buttion_strong_(y)_hp.tscn
+│   │   │   │   ├── up_button_air_(y)_hp.tscn
+│   │   │   │   └── up_button_low_(y)_hp.tscn
+│   │   │   ├── bases
+│   │   │   │   ├── base_chars.tscn
+│   │   │   │   └── enemy_base.tscn
+│   │   │   ├── primary_boxes
+│   │   │   │   ├── defult_primary_hurt_boxes.tscn
+│   │   │   │   └── wolf_primary_hurt_boxes.tscn
+│   │   │   └── resources
+│   │   │       ├── animations
+│   │   │       │   ├── animations_parts
+│   │   │       │   │   ├── basic_forward_moving_projectile.tres
+│   │   │       │   │   ├── dash_part_1.tres
+│   │   │       │   │   ├── dash_part_2.tres
+│   │   │       │   │   ├── test_1.tres
+│   │   │       │   │   ├── test_2.tres
+│   │   │       │   │   ├── test_3.tres
+│   │   │       │   │   └── test_4.tres
+│   │   │       │   └── curves
+│   │   │       │       ├── constant_velocity.tres
+│   │   │       │       ├── decresing_velocity_or_constant_deceleration.tres
+│   │   │       │       └── incresing_veloicty_or_constant_acceleration.tres
+│   │   │       ├── CPU_settings
+│   │   │       │   ├── boss_1_settings.tres
+│   │   │       │   ├── far_zoner_settings.tres
+│   │   │       │   ├── wolf_cpu_settings.tres
+│   │   │       │   └── zonner_boss_settings.tres
+│   │   │       └── player_resources
+│   │   │           ├── agent_stats.tres
+│   │   │           └── player_fireball_part_1.tres
+│   │   └── ready_scenes
+│   │       ├── basic_zonner_fire_ball.tscn
+│   │       ├── basic_zonner_lazer.tscn
+│   │       ├── basic_zonner_spike.tscn
+│   │       ├── boss_1.tscn
+│   │       ├── hurtable_player.tscn
+│   │       ├── player_agent.tscn
+│   │       ├── wolf_cpu.tscn
+│   │       └── zonner.tscn
+│   ├── systems
+│   │   ├── entity_systems
+│   │   │   ├── base_classes
+│   │   │   │   ├── behaviour_base.gd
+│   │   │   │   ├── behaviour_base.gd.uid
+│   │   │   │   ├── entity_base.gd
+│   │   │   │   └── entity_base.gd.uid
+│   │   │   ├── cpu_systems
+│   │   │   │   ├── enemy_base.gd
+│   │   │   │   ├── enemy_base.gd.uid
+│   │   │   │   ├── enemy_logic.gd
+│   │   │   │   ├── enemy_logic.gd.uid
+│   │   │   │   ├── self_combo_tracker.gd
+│   │   │   │   └── self_combo_tracker.gd.uid
+│   │   │   ├── player systems
+│   │   │   │   ├── dash.gd
+│   │   │   │   ├── dash.gd.uid
+│   │   │   │   ├── input_manager.gd
+│   │   │   │   ├── input_manager.gd.uid
+│   │   │   │   ├── move_list.gd
+│   │   │   │   ├── move_list.gd.uid
+│   │   │   │   ├── movement.gd
+│   │   │   │   └── movement.gd.uid
+│   │   │   ├── shared
+│   │   │   │   ├── attack_tree_components
+│   │   │   │   │   ├── active_hitbox.gd
+│   │   │   │   │   ├── active_hitbox.gd.uid
+│   │   │   │   │   ├── attack.gd
+│   │   │   │   │   ├── attack.gd.uid
+│   │   │   │   │   ├── attack_manager.gd
+│   │   │   │   │   ├── attack_manager.gd.uid
+│   │   │   │   │   ├── frame.gd
+│   │   │   │   │   ├── frame.gd.uid
+│   │   │   │   │   ├── healbox_area.gd
+│   │   │   │   │   ├── healbox_area.gd.uid
+│   │   │   │   │   ├── hitbox_area.gd
+│   │   │   │   │   ├── hitbox_area.gd.uid
+│   │   │   │   │   ├── hurtbox_area.gd
+│   │   │   │   │   ├── hurtbox_area.gd.uid
+│   │   │   │   │   ├── projectile_area.gd
+│   │   │   │   │   ├── projectile_area.gd.uid
+│   │   │   │   │   ├── spawn_object.gd
+│   │   │   │   │   └── spawn_object.gd.uid
+│   │   │   │   ├── animation_tool_2.gd
+│   │   │   │   ├── animation_tool_2.gd.uid
+│   │   │   │   ├── animation_tool.gd
+│   │   │   │   ├── animation_tool.gd.uid
+│   │   │   │   ├── base_sprite_manager.gd
+│   │   │   │   ├── base_sprite_manager.gd.uid
+│   │   │   │   ├── frame_timer_compnent.gd
+│   │   │   │   ├── frame_timer_compnent.gd.uid
+│   │   │   │   ├── gravity.gd
+│   │   │   │   ├── gravity.gd.uid
+│   │   │   │   ├── primary_hurt_boxes.gd
+│   │   │   │   ├── primary_hurt_boxes.gd.uid
+│   │   │   │   ├── scale.gd
+│   │   │   │   ├── scale.gd.uid
+│   │   │   │   ├── stun_manager.gd
+│   │   │   │   └── stun_manager.gd.uid
+│   │   │   ├── turret.gd
+│   │   │   └── turret.gd.uid
+│   │   ├── game_systems_and_auto_loads
+│   │   │   ├── boss_zone.gd
+│   │   │   ├── boss_zone.gd.uid
+│   │   │   ├── cutscene_area.gd
+│   │   │   ├── cutscene_area.gd.uid
+│   │   │   ├── frame_by_frame_mode.gd
+│   │   │   ├── frame_by_frame_mode.gd.uid
+│   │   │   ├── frame_by_frame_mode_hint.gd
+│   │   │   ├── frame_by_frame_mode_hint.gd.uid
+│   │   │   ├── game_settings.gd
+│   │   │   ├── game_settings.gd.uid
+│   │   │   ├── helper_functions.gd
+│   │   │   ├── helper_functions.gd.uid
+│   │   │   ├── hit_stop_and_shake.gd
+│   │   │   ├── hit_stop_and_shake.gd.uid
+│   │   │   ├── on_hit_audio_manager.gd
+│   │   │   ├── on_hit_audio_manager.gd.uid
+│   │   │   ├── set_cam.gd
+│   │   │   └── set_cam.gd.uid
+│   │   ├── resource_scripts
+│   │   │   ├── animation_resource_2.gd
+│   │   │   ├── animation_resource_2.gd.uid
+│   │   │   ├── animation_resource.gd
+│   │   │   ├── animation_resource.gd.uid
+│   │   │   ├── enemy_settings.gd
+│   │   │   ├── enemy_settings.gd.uid
+│   │   │   ├── entity_stats_resource.gd
+│   │   │   ├── entity_stats_resource.gd.uid
+│   │   │   ├── healbox_data_resource.gd
+│   │   │   ├── healbox_data_resource.gd.uid
+│   │   │   ├── hitbox_data_resouce.gd
+│   │   │   ├── hitbox_data_resouce.gd.uid
+│   │   │   ├── player_stats_resource.gd
+│   │   │   └── player_stats_resource.gd.uid
+│   │   └── ui
+│   │       ├── menus
+│   │       │   ├── cutscene_area.tscn
+│   │       │   ├── cutscene_pause_menu.tscn
+│   │       │   ├── cutscene_test.tscn
+│   │       │   ├── dialogue_menu.gd
+│   │       │   ├── dialogue_menu.gd.uid
+│   │       │   ├── dialogue_menu.tscn
+│   │       │   ├── menu_base.gd
+│   │       │   ├── menu_base.gd.uid
+│   │       │   ├── menu_controller_root.gd
+│   │       │   ├── menu_controller_root.gd.uid
+│   │       │   ├── menu_controller_root.tscn
+│   │       │   ├── pause_menu.gd
+│   │       │   ├── pause_menu.gd.uid
+│   │       │   ├── pause_menu.tscn
+│   │       │   ├── settings_menu.gd
+│   │       │   ├── settings_menu.gd.uid
+│   │       │   ├── settings_menu.tscn
+│   │       │   ├── start_menu.gd
+│   │       │   ├── start_menu.gd.uid
+│   │       │   ├── start_menu.tscn
+│   │       │   └── start_screen.tscn
+│   │       ├── defult_label_settings.tres
+│   │       ├── info_of_channel_and_github.gd
+│   │       ├── info_of_channel_and_github.gd.uid
+│   │       ├── info of channel and github.tscn
+│   │       ├── linkable_text.gd
+│   │       ├── linkable_text.gd.uid
+│   │       ├── on_screen_combo_tracker.gd
+│   │       ├── on_screen_combo_tracker.gd.uid
+│   │       ├── on_screen_combo_tracker.tscn
+│   │       ├── simple_damage_#_effect.gd
+│   │       ├── simple_damage_#_effect.gd.uid
+│   │       ├── simple_health_bar.gd
+│   │       └── simple_health_bar.gd.uid
+│   └── world
+│       ├── resources
+│       │   └── tut_room_foam_axe.tres
+│       ├── check_or_savepoint.gd
+│       ├── check_or_savepoint.gd.uid
+│       ├── check_or_savepoint.tscn
+│       ├── default_bus_layout.tres
+│       ├── forest_level.tscn
+│       ├── grapple_point.tscn
+│       ├── moving_platform_elvator.tscn
+│       ├── simple_moving_platform.gd
+│       ├── simple_moving_platform.gd.uid
+│       ├── tutoral_room.tscn
+│       ├── tut_room_axe.gd
+│       ├── tut_room_axe.gd.uid
+│       └── wizard_level.tscn
+├── script_templates
+│   └── Node
+│       ├── BehaviorTemplate.gd
+│       └── BehaviorTemplate.gd.uid
+├── testings
+│   ├── auto_moving_projectile.tscn
+│   ├── heal_area.tscn
+│   ├── spwan test1.tscn
+│   └── testing.tscn
+├── world bulding game 1
+│   ├── draft video slides
+│   │   ├── attack tree.odp
+│   │   ├── how to use fightvania.odp
+│   │   ├── input managemnt slides.odp
+│   │   ├── move list vid.odp
+│   │   └── remake input and ryu.odp
+│   ├── fightvania project notes
+│   │   ├── (0) templates
+│   │   │   └── write practice template.md
+│   │   ├── analysis
+│   │   │   ├── analysis tools.md
+│   │   │   ├── facade notes and plan.md
+│   │   │   ├── notes form 3000 and list of videos.md
+│   │   │   ├── table analysis.md
+│   │   │   ├── testing page.md
+│   │   │   └── the need statements.md
+│   │   ├── dev log stuff
+│   │   │   ├── notes on usage since its still buggy.md
+│   │   │   └── videos script kinda.md
+│   │   ├── ideas for game stuff
+│   │   │   ├── balance decisions to consider some that other games don't have.md
+│   │   │   ├── Colabs i'm willing to.md
+│   │   │   ├── educational enemys.md
+│   │   │   ├── Events or alternate game modes and system ideas.md
+│   │   │   ├── for fun lols.md
+│   │   │   ├── general art references.md
+│   │   │   ├── ideas art stuff.md
+│   │   │   ├── ideas for chars for their ability.md
+│   │   │   ├── other games.md
+│   │   │   └── streamer lols.md
+│   │   ├── .obsidian
+│   │   │   ├── appearance.json
+│   │   │   ├── app.json
+│   │   │   ├── core-plugins.json
+│   │   │   ├── graph.json
+│   │   │   ├── templates.json
+│   │   │   └── workspace.json
+│   │   ├── story stuff
+│   │   │   ├── game 0
+│   │   │   │   ├── game 0 story.md
+│   │   │   │   └── reference searches.md
+│   │   │   ├── script parts
+│   │   │   │   ├── Everyone except player is killed.md
+│   │   │   │   ├── final section.md
+│   │   │   │   ├── job descriptions and merc hub.md
+│   │   │   │   ├── player and mentor.md
+│   │   │   │   ├── player and parents.md
+│   │   │   │   ├── player and siblings and or pets.md
+│   │   │   │   └── the evidences.md
+│   │   │   ├── writing practice
+│   │   │   │   ├── (0) ideas
+│   │   │   │   │   └── list of ideas for writing practice.md
+│   │   │   │   ├── critique of common or important and super notes.md
+│   │   │   │   ├── Emotions.md
+│   │   │   │   ├── People interacting.md
+│   │   │   │   ├── places.md
+│   │   │   │   └── species notes.md
+│   │   │   ├── charaters.md
+│   │   │   ├── miscellaneous world stuff.md
+│   │   │   ├── plot order + game progression.md
+│   │   │   ├── setting.md
+│   │   │   ├── some story questions to help or confuse.md
+│   │   │   └── summry plot.md
+│   │   ├── TODO's
+│   │   │   ├── December schedule.md
+│   │   │   ├── FIXME or known errors or anoinces.md
+│   │   │   ├── make a speech to (text to)  speak replacement.md
+│   │   │   ├── roll back ?.md
+│   │   │   └── TODO list I done list for fighting game.md
+│   │   ├── what should I do regarding geting funding and who to publish
+│   │   │   ├── constraints
+│   │   │   │   ├── 1 page article.md
+│   │   │   │   └── list of constraints.md
+│   │   │   ├── hmmm.md
+│   │   │   ├── I may want to pay people.md
+│   │   │   ├── monetization.md
+│   │   │   └── notes on what is a indie dev company.md
+│   │   ├── core game values.md
+│   │   ├── self plays games.md
+│   │   └── sort-able search view.base
+│   └── files of analiysis
+│       ├── does it have a dedicated jump button.ods
+│       └── does it have a dedicated jump on joy down.md
+├── .editorconfig
+├── export_presets.cfg
+├── .gitattributes
+├── .gitignore
+├── Icon.png
+├── Icon.png.import
+├── icon.svg
+├── icon.svg.import
+├── LICENSE
+├── project.godot
+├── README.md
+├── Save_0.tres
+└── tree.txt
+
+64 directories, 386 files

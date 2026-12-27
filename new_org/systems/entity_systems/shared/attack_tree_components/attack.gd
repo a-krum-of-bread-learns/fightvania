@@ -61,10 +61,9 @@ var can_follow_up: bool = false
 
 
 @export_subgroup("tweens stuff \\ animation")
-## An ordered sequence of [AnimationResource], played start to finish see [AnimationResource] for more info.
-@export var animation_stuff: Array[AnimationResource]
-@export var keep_momnetum_of_tween_start_x: bool = false
-@export var keep_momnetum_of_tween_start_y: bool = false
+## An ordered sequence of [ProjectileAnimationResource], played start to finish see [ProjectileAnimationResource] for more info.
+@export var animation_stuff: Array[PlayerAnimationResource]
+
 @export var keep_momnetum_of_tween_end_x: bool = false
 @export var keep_momnetum_of_tween_end_y: bool = false
 @export_subgroup("audio stuff")
@@ -74,6 +73,7 @@ var can_follow_up: bool = false
 ## for there respective puropus 
 var attack_manager: AttackManager = self.get_parent()
 var frames: Array[Frame] ## the list of frames as childern with duplicates for full attack length. 
+var hitboxes: Array[HitBoxArea]
 var active_frame: int = 0 ## tracks the active frame
 var has_hit: bool = false
 
@@ -87,6 +87,8 @@ func _ready():
 			for i in frame.repeat_this_frame:
 				frames.append(frame)
 			frames.append(frame)
+			if frame.get_hitboxarea():
+				hitboxes.append(frame.get_hitboxarea())
 	for value in combo_attacks_dictionary.values():
 		HelperFuncs.check_if_null(value,"a combo attack is defined but the dictionary",self)
 
@@ -113,6 +115,8 @@ func set_can_follow_up():
 func reset():
 	for frame: Frame in frames:
 		frame.set_frame_disabled(true)
+	for hitbox in hitboxes:
+		hitbox.hit_exeptions_local.clear()
 	active_frame = 0 ## tracks the active frame
 	can_speical_cancel = false
 	can_combo = false

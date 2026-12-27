@@ -24,7 +24,6 @@ anti_airs = [null]
 rays = [NodePath("../../folder to be scaled/boss folder/hitbox detect")]
 ledge_ray = NodePath("../../folder to be scaled/boss folder/floor detect")
 timer = NodePath("../../folder to be scaled/boss folder/FrameTimer")
-enabled = true
 host = NodePath("../..")
 metadata/_custom_type_script = "uid://c5ucrpov3ddtq"
 
@@ -33,15 +32,12 @@ host = NodePath("../..")
 
 [node name="left buttion jab (X) lp" parent="folder to be scaled/AttackManager" parent_id_path=PackedInt32Array(1268911525) index="0" unique_id=508514690 node_paths=PackedStringArray("combo_attacks_dictionary") instance=ExtResource("10_5uoak")]
 combo_attacks_dictionary = {
-14: null
+14: NodePath(".")
 }
 
 [node name="left button low (X) lp" parent="folder to be scaled/AttackManager" parent_id_path=PackedInt32Array(1268911525) index="1" unique_id=14818658 instance=ExtResource("11_hxi14")]
 
-[node name="up buttion (Y) hp" parent="folder to be scaled/AttackManager" parent_id_path=PackedInt32Array(1268911525) index="2" unique_id=2065512744 node_paths=PackedStringArray("combo_attacks_dictionary") instance=ExtResource("13_pb0oo")]
-combo_attacks_dictionary = {
-18: null
-}
+[node name="up buttion (Y) hp" parent="folder to be scaled/AttackManager" parent_id_path=PackedInt32Array(1268911525) index="2" unique_id=2065512744 instance=ExtResource("13_pb0oo")]
 hit_sound = ExtResource("14_r6h4o")
 
 [node name="up button low (Y) Hp" parent="folder to be scaled/AttackManager" parent_id_path=PackedInt32Array(1268911525) index="3" unique_id=2086936221 instance=ExtResource("12_dluaq")]

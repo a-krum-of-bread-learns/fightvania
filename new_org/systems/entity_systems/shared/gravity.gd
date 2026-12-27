@@ -21,6 +21,8 @@ func fall(delta_):
 func _process(delta):
 	if host.is_stuned:
 		host.is_falling = true
+	elif host.is_animating: host.is_falling = false
+	elif host.is_animating == false: host.is_falling = true
 	if host.is_falling:
 		fall(delta)
 	

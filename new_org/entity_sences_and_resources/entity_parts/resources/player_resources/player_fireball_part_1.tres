@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="AnimationResource" format=3 uid="uid://245un2wv23yf"]
+
+[ext_resource type="Script" uid="uid://sx7qv8babvbw" path="res://new_org/systems/resource_scripts/projectile_animation_resource.gd" id="1_wqkga"]
+
+[resource]
+script = ExtResource("1_wqkga")
+time_in_frames = 100
+displacement = Vector2(300, 0)
+metadata/_custom_type_script = "uid://sx7qv8babvbw"

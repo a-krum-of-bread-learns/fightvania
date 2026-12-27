@@ -22,11 +22,6 @@ func movement_update(desired_dir: int) -> void:
 	# crouch or attacking case on ground
 	if host.is_on_floor() and (host.is_crouching or host.is_attacking): # removing or host.is_attacking allowes attacking while moving but the direction check is still applyed
 		host.velocity.x = 0
-		host.is_dashing = false
-		return
-	# if dash early return
-	if host.is_dashing:
-		return
 	# normal walk
 	if host.is_on_floor() and not host.is_crouching:
 		host.velocity.x = host.stats.move_speed * desired_dir
@@ -56,7 +51,6 @@ func start_jump(dir: int):
 	elif host.is_jumping:
 		can_c_jump = false
 		host.is_falling = true
-		host.is_dashing = false
 		
 	#ground 
 	if host.is_on_floor():
@@ -99,7 +93,7 @@ func continue_jump(input_direction: int):
 		
 ## process is process (7)
 func _process(_delta):
-	if host.is_stuned: return
+	if host.is_stuned or host.is_animating: return
 	if host.is_attacking == false:
 		if host.is_jumping: continue_jump(current_jump_direction)
 		

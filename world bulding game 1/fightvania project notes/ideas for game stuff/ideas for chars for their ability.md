@@ -144,11 +144,14 @@
     - could have special bonus for healing the opponent too other than just combo extensions
     - also could be place able healing thing that the opponent can use
 - mical Jackson (idk if this name is right but ill go with )
-<<<<<<< HEAD
     - a char that never faces you and simple beats you up without looking at your character and always is moon walking
 - char with cute muscle 
 	- they have a pet or something that fights on with or on behalf of the player
 - the terreria grabling hook
-=======
-    - a char that never faces you and simple beats you up without looking at your character and always is moon walking
->>>>>>> 32c5fff (improvemnts from core added file renames to snake case needed and exports should be checked)
+- an idol that also really likes marshal arts giving me meteor hammer microphone. concealed sword magic girl and pole arm acrobatic: ("no sexualization of people ever") whatever that hanging rope/ fabric acrobatics is ("aerial rope"/"Corde lisse") with a bow or meteor hammer
+- a frigging tank that super fast like a hack and slash character
+- a titan fall titan cause why the heck not
+- a character with attacking without button presses using the second stick to input attacks or a button into a stance to draw the attacks draw /\ to do one swing up and one back down without button presses like normal fighting game characters 
+- mamdani would be funny
+	fast and free buses 
+	id need more ideas by studying him

@@ -44,7 +44,7 @@ ranked
 lab rats mode
 	cool combos
 items
-	to some game modes
+	to some game modes like smash and Brawlhala because its also fun to have casual games
 more ways to engage with modes 
 hardest difficulty IAI
 	where they input read and you are required to punish doge etc (tekken ghost battle)

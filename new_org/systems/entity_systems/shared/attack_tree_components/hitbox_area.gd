@@ -12,8 +12,11 @@ class_name HitBoxArea extends ActiveHitBox
 @export_category("buttions")
 @export var add_hit_box_shape: bool = false
 @export var fix_color_buttion: bool = false
-#TODO consider removing this refrence and doing it difrently?
-@onready var attack_manager: AttackManager = get_parent().get_parent().get_parent()## easy refence of the attack manager
+@export_category("game function")
+@export var treat_as_projectile: bool = false ##unused right now but would be impornatn for telling apart some things in some cases like for perfect parry in sf6
+var is_grounded_check: Callable = func(): return true 
+var attacker_to_exclude: EntityBase = null 
+var hit_exeptions_local: Array[EntityBase]
 # TODO consider puting a signal here for the damage function to tell projectiles to stop when enity is hit sometimes
 signal has_hit_signal(entity: EntityBase, is_blocked: bool)
 ## conects singals and is just to warn the hit box has no info and where 
@@ -22,13 +25,11 @@ func _ready():
 	HelperFuncs.check_if_null(attack_data,"attack_data", self)
 	attack_data.validate_data(self)
 	super._ready()
-	self.collision_mask = attack_manager.host.hit_box_mask
-	
 
 ## orginal damage is overwritten with better logic [br]
-## esantaly the fucntion to deal damage if target is valid  blocking logic contained here
-
+## esantaly the fucntion to deal damage if target is valid blocking logic contained here
 func damage(area):
+	print(area)
 	if area is not HurtBoxArea:
 		return
 	#this code is if their is no enity 
@@ -38,13 +39,13 @@ func damage(area):
 		return
 	var attacked_entity: EntityBase = area.health.host 
 	#put here for renable if wanted
-	print(attack_manager.hit_expetions)
+	print(hit_exeptions_local)
 	#prevents hiting self even if i hit somthing else
-	if attack_manager.hit_expetions.is_empty():
-		attack_manager.hit_expetions.append(attack_manager.host)
+	if hit_exeptions_local.is_empty():
+		hit_exeptions_local.append(attacker_to_exclude)
 	# prevents self damage and hitting again
-	if attack_manager.hit_expetions.has(attacked_entity) == false: 
-		attack_manager.hit_expetions.append(attacked_entity)
+	if hit_exeptions_local.has(attacked_entity) == false: 
+		hit_exeptions_local.append(attacked_entity) # TODO is this line needed any more since hit expetions exists?
 		#stun and damage calls are inside
 		var is_blocked: bool = block_check2(attacked_entity, area)
 		has_hit_signal.emit(attacked_entity,is_blocked)
@@ -53,7 +54,8 @@ func damage(area):
 			
 ## true means blocked
 func high_low_block_check(attacked_entity: EntityBase)-> bool: #TODO for projectile high low check try overwtitng and deciden between new logic and defult logic
-	if attack_manager.host.is_on_floor() == false:
+	if is_grounded_check.call() == false:
+		print("air attack is mid")
 		#FIXME air peojectiles would be considered overhead witch may be bad 
 		return attacked_entity.block_type == attack_data.HIT_TYPE.OVER
 	if attacked_entity.block_type == attacked_entity.BLOCK_TYPE.ALL:
@@ -61,6 +63,7 @@ func high_low_block_check(attacked_entity: EntityBase)-> bool: #TODO for project
 	elif attack_data.hit_type == attacked_entity.block_type:
 		return true
 	return attack_data.hit_type == attack_data.HIT_TYPE.MID
+	
 	
 
 #TODO decide on air block
@@ -88,16 +91,10 @@ func block_check2(attacked_entity: EntityBase, area: HurtBoxArea) -> bool:
 	var blocked: bool = block_check_look_up[bit_index]
 	print("bit index for blocking: " + str(bit_index))
 
-	var vector_direction: Vector2 = (
-		Vector2.UP + Vector2.LEFT if attack_from_right
-		else Vector2.UP + Vector2.RIGHT
-	)
-
 	if not blocked:
 		if attacked_entity.combo_tracker == null or attacked_entity.combo_tracker.damage_allowed():
 			area.health.reduce_health(attack_data.damage)
-
-	area.stun_manager.start_stun_with_tween(attack_data, vector_direction, blocked)
+	area.stun_manager.start_stun(attack_data,attacked_entity.is_facing_right, blocked)
 	print(area.health.current_health)
 	return blocked
 #endregion game code

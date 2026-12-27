@@ -12,3 +12,9 @@ Akrum formula
 $$
 videos\_time * x + fgc\_research\_time*y = akrum\_time
 $$
+
+| thing i drew                           | time |
+| -------------------------------------- | ---- |
+| grass tile set                         | 1h   |
+| furniture page 1                       | idk  |
+| the office background door with person | idk  |

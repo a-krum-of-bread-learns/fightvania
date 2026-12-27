@@ -64,6 +64,7 @@ Check the existing motion constants and naming legend in the file before introdu
 if an existing motion constant already matches what's needed, reuse it rather than duplicating it.
 All quarter circle motions exluding EX and PK and all normals exlusing EX and PK are already supported by default ask if they want to add suprot for those .
 
+if user states no buttion the buttion will be the last direction pressed 
 if the user is using gd script tell the user not to paste over all of the existing code but to only add the smaller section you're providing
 once they finish pasting also tell them to add to the ready function if there is anything missing or needed to be added 
 """
@@ -159,6 +160,8 @@ func _ready():
 	normals_temp.merge(air_heavy_punch_normals)
 	
 	# Merge all specials
+	all_specials.merge(grounded_dashes)
+	all_specials.merge(air_dashes)
 	all_specials.merge(grounded_light_kick_specials)
 	all_specials.merge(air_light_kick_specials)
 	all_specials.merge(grounded_light_punch_specials)
@@ -252,6 +255,35 @@ func _ready():
 
 #----------------------------------------------------------------------#
 # for the full ai propmt copy from here up pas this line is just the vriable managemnt format that the ai coulf explain to you for the docuemt coment
+
+# -------------------------
+# dash moves (motion only, no attack button)
+# -------------------------
+@export_group("\'special moves\' dash")
+@export var dash_forward: Attack
+@export var dash_back: Attack
+@export var air_dash_forward: Attack
+@export var air_dash_back: Attack
+
+@onready var grounded_dashes: Dictionary = {
+	AttackKey.new(true, true, DASHR, R): dash_forward,
+	AttackKey.new(true, true, DASHL, L): dash_back,
+
+	AttackKey.new(true, false, DASHL, L): dash_forward,
+	AttackKey.new(true, false, DASHR, R): dash_back}
+
+@onready var air_dashes: Dictionary = {
+	AttackKey.new(false, true, DASHR, R): air_dash_forward,
+	AttackKey.new(false, true, DASHL, L): air_dash_back,
+
+	AttackKey.new(false, false, DASHL, L): air_dash_forward,
+	AttackKey.new(false, false, DASHR, R): air_dash_back}
+
+
+
+
+
+
 
 # -------------------------
 # all of these are individual Attacks (exported)

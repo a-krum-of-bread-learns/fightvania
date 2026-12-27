@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://od41351s0ekc"]
 
 [ext_resource type="Script" uid="uid://d1jws7mtubjk4" path="res://new_org/systems/entity_systems/shared/attack_tree_components/attack.gd" id="1_o2me3"]
+[ext_resource type="Script" uid="uid://g55pg52ohqnq" path="res://new_org/systems/resource_scripts/player_animation_resource.gd" id="2_6lpp6"]
 [ext_resource type="Script" uid="uid://dls3atlfdqo1s" path="res://new_org/systems/entity_systems/shared/attack_tree_components/frame.gd" id="2_rh0hy"]
 [ext_resource type="AudioStream" uid="uid://d0npi3n5pcxik" path="res://new_org/art/copy right free audio assets/session.mp3" id="2_xh1h7"]
 [ext_resource type="Script" uid="uid://c13qe4fn2fxbb" path="res://new_org/systems/entity_systems/shared/attack_tree_components/hitbox_area.gd" id="3_w6mgf"]
@@ -8,6 +9,17 @@
 [ext_resource type="Script" uid="uid://bb1wtn63y7sur" path="res://new_org/systems/resource_scripts/hitbox_data_resouce.gd" id="4_xh1h7"]
 [ext_resource type="Script" uid="uid://bmbi4lyfgdixu" path="res://new_org/systems/entity_systems/shared/attack_tree_components/hurtbox_area.gd" id="5_fwpix"]
 [ext_resource type="Texture2D" uid="uid://d1ypdkakdt462" path="res://new_org/art/copy right free art assets/crouch_kick.png" id="7_fwpix"]
+
+[sub_resource type="Curve" id="Curve_ixx48"]
+_data = [Vector2(0, 0), 0.0, 1.0, 0, 1, Vector2(1, 1), 1.0, 0.0, 1, 0]
+point_count = 2
+
+[sub_resource type="Resource" id="Resource_qon3n"]
+script = ExtResource("2_6lpp6")
+time_in_frames = 10
+displacement = Vector2(10, 0)
+curve_x = SubResource("Curve_ixx48")
+metadata/_custom_type_script = "uid://g55pg52ohqnq"
 
 [sub_resource type="Resource" id="Resource_iemai"]
 script = ExtResource("4_xh1h7")
@@ -34,6 +46,7 @@ start_frame_combo = 8
 end_frame_combo = 16
 start_frame_speical_cancel = 5
 end_frame_speical_cancel = 16
+animation_stuff = Array[ExtResource("2_6lpp6")]([SubResource("Resource_qon3n")])
 hit_sound = ExtResource("2_xh1h7")
 
 [node name="frame # 1-4" type="Node2D" parent="." unique_id=1562668810]
@@ -50,8 +63,8 @@ script = ExtResource("2_rh0hy")
 repeat_this_frame = 3
 
 [node name="hit_box # 100" type="Area2D" parent="frame # 5-8" unique_id=1304310638]
-collision_layer = 2
-collision_mask = 2
+collision_layer = 4
+collision_mask = 4
 script = ExtResource("3_w6mgf")
 attack_data = SubResource("Resource_iemai")
 

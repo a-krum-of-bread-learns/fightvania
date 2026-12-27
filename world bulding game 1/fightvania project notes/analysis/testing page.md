@@ -73,8 +73,6 @@ sf6 has a pause in its combos with drive rush
 sf6 has a pause in its combos with drive rush
 note make a part to practice cancels and explain cancels more
 # self plays games
-for notes go to [[self plays games]] 
-
 ### how long until I feel comfortable playing in sf6 with char 
 **JP and Aki exluded** 
 ### how long until i feel comfortable playing in gg stive with char 
@@ -113,6 +111,17 @@ AD melty blood on kohaku played call of duty and forza horizn 4 years ago 2h
 | ----------------------- | --------------------------------- | -------------------------------------------------------------- | ------------------ |
 | combo 1                 | 7                                 | 6 because of the diagonal launcher and that it has tbe be down | yes                |
 | combo 2                 | 30                                | 2                                                              | yes                |
-| combo 2 but with triger | 5                                 | 5                                                              |                    |
+| combo 1 but with triger | 5                                 | 5                                                              |                    |
 enjoyed and had a good time with a melty blood style cancel system
 i should be less specific with the inputs for the combos so that acb and Da,Db,Dc are considered the same 
+
+FH on kohaku had 45 min only expert
+
+skipped movement since he has played games before specified mortal combat 11 for 2 years 
+learned a special move on his own 
+
+| test    | # of attempts before landing once | how easy they felt it was out of 10 10 very easy | did it combo fully |
+| ------- | --------------------------------- | ------------------------------------------------ | ------------------ |
+| combo 1 | 3                                 | 7                                                | yes                |
+| combo 2 | 13                                | 5                                                | yes                |
+
