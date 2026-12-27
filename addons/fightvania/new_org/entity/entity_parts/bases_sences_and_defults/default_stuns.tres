@@ -1,0 +1,53 @@
+[gd_resource type="Resource" script_class="DefualtStunAnimations" format=3 uid="uid://cl6sk81wl6pra"]
+
+[ext_resource type="Script" uid="uid://g55pg52ohqnq" path="res://addons/fightvania/new_org/entity/entity_systems/player and cpu systems/shared/entity_animation_resource.gd" id="1_673g3"]
+[ext_resource type="Script" uid="uid://bsb7b3xxcwbq6" path="res://addons/fightvania/new_org/entity/entity_parts/bases_sences_and_defults/stun_defult_animations.gd" id="2_8gxr6"]
+
+[sub_resource type="Curve" id="Curve_7dbss"]
+_data = [Vector2(0, 0), 0.0, 1.4, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Resource" id="Resource_xcupp"]
+script = ExtResource("1_673g3")
+time_in_frames = 22
+displacement = Vector2(50, -120)
+curve_y = SubResource("Curve_7dbss")
+metadata/_custom_type_script = "uid://g55pg52ohqnq"
+
+[sub_resource type="Curve" id="Curve_y5thh"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(1, 1), 1.4, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Resource" id="Resource_xkehg"]
+script = ExtResource("1_673g3")
+time_in_frames = 22
+displacement = Vector2(50, 100)
+curve_y = SubResource("Curve_y5thh")
+metadata/_custom_type_script = "uid://g55pg52ohqnq"
+
+[sub_resource type="Resource" id="Resource_q4ws2"]
+script = ExtResource("1_673g3")
+time_in_frames = 1
+displacement = Vector2(0, 20)
+metadata/_custom_type_script = "uid://g55pg52ohqnq"
+
+[sub_resource type="Resource" id="Resource_12eey"]
+script = ExtResource("1_673g3")
+time_in_frames = 22
+displacement = Vector2(25, -120)
+curve_y = SubResource("Curve_7dbss")
+metadata/_custom_type_script = "uid://g55pg52ohqnq"
+
+[sub_resource type="Resource" id="Resource_y5thh"]
+script = ExtResource("1_673g3")
+time_in_frames = 22
+displacement = Vector2(25, 100)
+curve_y = SubResource("Curve_y5thh")
+metadata/_custom_type_script = "uid://g55pg52ohqnq"
+
+[resource]
+script = ExtResource("2_8gxr6")
+air_stun = Array[ExtResource("1_673g3")]([SubResource("Resource_xcupp"), SubResource("Resource_xkehg")])
+knock_down = Array[ExtResource("1_673g3")]([SubResource("Resource_q4ws2")])
+launch = Array[ExtResource("1_673g3")]([SubResource("Resource_12eey"), SubResource("Resource_y5thh")])
+metadata/_custom_type_script = "uid://bsb7b3xxcwbq6"

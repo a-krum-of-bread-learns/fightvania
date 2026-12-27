@@ -1,6 +1,6 @@
 ## this script sets a defualt contol lay out based on the deveopler of fightvainia's contol scheme in a auto load
 ## fightvaina defualt contols witch are bad but work for testing 
-# this script had some ai help  and some jsut finding things online 
+# this script had some ai help and some jsut finding things online 
 extends Node
 @export var enable: bool = true
 const dictionarykeys: Dictionary[StringName, Key] = {
